@@ -36,6 +36,15 @@ title: Copywriting Samples
             <h2>Your Startup Needs a Product, Not a Cloud Infrastructure Team</h2><p>An independent executive thought leadership sample inspired by Labyrinth Labs, with a LinkedIn post and six-page visual carousel.</p>
             <a class="text-link" href='{{ "/copywriting-samples/your-startup-needs-a-product-not-a-cloud-infrastructure-team/" | relative_url }}'>View sample →</a></div>
         </section>
+        <section class="subpage-card copywriting-sample-card">
+          <a href='{{ "/copywriting-samples/stop-building-cloud-infrastructure-from-scratch/" | relative_url }}' class="copywriting-thumbnail"><img src='{{ "/copywriting-samples/stop-building-cloud-infrastructure-from-scratch/assets/hero.png" | relative_url }}' alt="Modular cloud infrastructure foundation illustration"></a>
+          <div>
+            <span class="sample-tags">Technical Marketing · Cloud Infrastructure · DevOps</span>
+            <h2>Stop Building Cloud Infrastructure from Scratch: A Smarter Approach to Scaling</h2>
+            <p>An independent technical marketing article exploring reusable cloud foundations, infrastructure automation and scalable architecture, featuring Labyrinth Labs and real-world use cases.</p>
+            <a class="text-link" href='{{ "/copywriting-samples/stop-building-cloud-infrastructure-from-scratch/" | relative_url }}'>Read article →</a>
+          </div>
+        </section>
       </div>
     </main>
   </div>
