@@ -30,6 +30,12 @@ title: Copywriting Samples
             <a class="text-link" href='{{ "/copywriting-samples/scaling-enterprise-ai-with-amazon-bedrock-and-anthropic-claude/" | relative_url }}'>Read article →</a>
           </div>
         </section>
+        <section class="subpage-card copywriting-sample-card">
+          <a href='{{ "/copywriting-samples/your-startup-needs-a-product-not-a-cloud-infrastructure-team/" | relative_url }}' class="copywriting-thumbnail"><img src='{{ "/copywriting-samples/your-startup-needs-a-product-not-a-cloud-infrastructure-team/assets/linkedin-visual.png" | relative_url }}' alt="Product focus and cloud infrastructure editorial illustration"></a>
+          <div><span class="sample-tags">CEO Ghostwriting · LinkedIn · Cloud Strategy</span>
+            <h2>Your Startup Needs a Product, Not a Cloud Infrastructure Team</h2><p>An independent executive thought leadership sample inspired by Labyrinth Labs, with a LinkedIn post and six-page visual carousel.</p>
+            <a class="text-link" href='{{ "/copywriting-samples/your-startup-needs-a-product-not-a-cloud-infrastructure-team/" | relative_url }}'>View sample →</a></div>
+        </section>
       </div>
     </main>
   </div>
