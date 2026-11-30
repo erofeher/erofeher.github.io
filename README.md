@@ -8,6 +8,7 @@ This repository contains my technical writing portfolio, including API documenta
 - User guide and troubleshooting samples.
 - Documentation methodology.
 - AI-assisted technical writing workflow.
+- [Technical marketing and copywriting samples](https://erofeher.github.io/copywriting-samples.html).
 
 ## Live Site
 

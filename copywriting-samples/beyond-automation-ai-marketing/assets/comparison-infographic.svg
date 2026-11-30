@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Fragmented vs. Connected AI Workflows</title><desc id="desc">Five conceptual comparisons across tools, teams, handovers, context and feedback. No measured data.</desc>
+<rect width="1600" height="900" fill="#f8fafc"/>
+<text x="64" y="66" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Fragmented vs. Connected AI Workflows</text>
+<text x="64" y="106" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#475569">Conceptual comparison | No measured data</text>
+<rect x="64" y="140" width="716" height="96" rx="14" fill="#e2e8f0" stroke="none" stroke-width="2"/>
+<rect x="820" y="140" width="716" height="96" rx="14" fill="#0f172a" stroke="none" stroke-width="2"/>
+<text x="94" y="180" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#334155">FRAGMENTED</text>
+<text x="94" y="212" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Task-level automation</text>
+<text x="850" y="180" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">CONNECTED</text>
+<text x="850" y="212" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#bae6fd">Workflow-level coordination</text>
+<rect x="64" y="258" width="716" height="101" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="820" y="258" width="716" height="101" rx="14" fill="#ffffff" stroke="#a5d8eb" stroke-width="2"/>
+<rect x="64" y="258" width="7" height="101" rx="3" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<rect x="820" y="258" width="7" height="101" rx="3" fill="#0891b2" stroke="none" stroke-width="2"/>
+<text x="94" y="281" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">01  TOOLS</text>
+<text x="94" y="312" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Isolated tools</text>
+<text x="94" y="340" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Each tool optimizes one task.</text>
+<text x="850" y="281" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#036984">01  TOOLS</text>
+<text x="850" y="312" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Coordinated stages and agents</text>
+<text x="850" y="340" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Specialists work from a shared plan.</text>
+<path d="M790 308 H810 M803 301 L810 308 L803 315" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="64" y="371" width="716" height="101" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="820" y="371" width="716" height="101" rx="14" fill="#ffffff" stroke="#a5d8eb" stroke-width="2"/>
+<rect x="64" y="371" width="7" height="101" rx="3" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<rect x="820" y="371" width="7" height="101" rx="3" fill="#0891b2" stroke="none" stroke-width="2"/>
+<text x="94" y="394" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">02  TEAMS</text>
+<text x="94" y="425" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Disconnected teams</text>
+<text x="94" y="453" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Teams repeat briefings and decisions.</text>
+<text x="850" y="394" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#036984">02  TEAMS</text>
+<text x="850" y="425" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Connected workflows</text>
+<text x="850" y="453" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Context travels between teams.</text>
+<path d="M790 421 H810 M803 414 L810 421 L803 428" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="64" y="484" width="716" height="101" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="820" y="484" width="716" height="101" rx="14" fill="#ffffff" stroke="#a5d8eb" stroke-width="2"/>
+<rect x="64" y="484" width="7" height="101" rx="3" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<rect x="820" y="484" width="7" height="101" rx="3" fill="#0891b2" stroke="none" stroke-width="2"/>
+<text x="94" y="507" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">03  HANDOVERS</text>
+<text x="94" y="538" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Manual handovers</text>
+<text x="94" y="566" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Approval ownership may be unclear.</text>
+<text x="850" y="507" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#036984">03  HANDOVERS</text>
+<text x="850" y="538" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Human governance</text>
+<text x="850" y="566" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Named owners review at defined gates.</text>
+<path d="M790 534 H810 M803 527 L810 534 L803 541" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="64" y="597" width="716" height="101" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="820" y="597" width="716" height="101" rx="14" fill="#ffffff" stroke="#a5d8eb" stroke-width="2"/>
+<rect x="64" y="597" width="7" height="101" rx="3" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<rect x="820" y="597" width="7" height="101" rx="3" fill="#0891b2" stroke="none" stroke-width="2"/>
+<text x="94" y="620" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">04  CONTEXT</text>
+<text x="94" y="651" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Repeated context gathering</text>
+<text x="94" y="679" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Briefs and brand rules are re-entered.</text>
+<text x="850" y="620" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#036984">04  CONTEXT</text>
+<text x="850" y="651" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Shared context</text>
+<text x="850" y="679" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Stages use consistent brief and brand rules.</text>
+<path d="M790 647 H810 M803 640 L810 647 L803 654" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="64" y="710" width="716" height="101" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="820" y="710" width="716" height="101" rx="14" fill="#ffffff" stroke="#a5d8eb" stroke-width="2"/>
+<rect x="64" y="710" width="7" height="101" rx="3" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<rect x="820" y="710" width="7" height="101" rx="3" fill="#0891b2" stroke="none" stroke-width="2"/>
+<text x="94" y="733" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">05  FEEDBACK</text>
+<text x="94" y="764" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Limited information sharing</text>
+<text x="94" y="792" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Results may arrive too late for planning.</text>
+<text x="850" y="733" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#036984">05  FEEDBACK</text>
+<text x="850" y="764" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#0f172a">Continuous feedback</text>
+<text x="850" y="792" font-family="Arial, sans-serif" font-size="22" font-weight="400" fill="#475569">Performance informs the next cycle.</text>
+<path d="M790 760 H810 M803 753 L810 760 L803 767" stroke="#64748b" stroke-width="3" fill="none"/>
+<text x="64" y="870" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">Illustrative editorial framework · Outcomes depend on implementation and governance.</text>
+</svg>
