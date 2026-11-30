@@ -21,6 +21,15 @@ title: Copywriting Samples
             <a class="text-link" href="{{ "/copywriting-samples/beyond-automation-ai-marketing/" | relative_url }}">Read article →</a>
           </div>
         </section>
+        <section class="subpage-card copywriting-sample-card">
+          <a href='{{ "/copywriting-samples/scaling-enterprise-ai-with-amazon-bedrock-and-anthropic-claude/" | relative_url }}' class="copywriting-thumbnail"><img src='{{ "/copywriting-samples/scaling-enterprise-ai-with-amazon-bedrock-and-anthropic-claude/assets/hero-image.png" | relative_url }}' alt="Conceptual enterprise AI cloud platform"></a>
+          <div>
+            <span class="sample-tags">Deep-Tech · Cloud Architecture · Enterprise AI</span>
+            <h2>Scaling Enterprise AI with Amazon Bedrock and Anthropic Claude</h2>
+            <p>A practical exploration of managed foundation model access, AI inference architecture, governance, security and scaling with Amazon Bedrock and Claude.</p>
+            <a class="text-link" href='{{ "/copywriting-samples/scaling-enterprise-ai-with-amazon-bedrock-and-anthropic-claude/" | relative_url }}'>Read article →</a>
+          </div>
+        </section>
       </div>
     </main>
   </div>
